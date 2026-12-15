@@ -1,17 +1,18 @@
-# PPS-SELF-LEARNING programming through problem solving
+# PPS-SELF-LEARNING
 
-Student Details
-Name : Divya Masute
-Roll number : 64
-course : programming through problem solving
-Department : CSE
-Academic Year : 2026-2027
+programming through problem solving
 
-programs
+## Student Details
+- Name : Tanmay Sandip Kadam
+- Roll number : 81
+- course : programming through problem solving
+- Department : CSE
+- Academic Year : 2026-2027
 
-assignment1_a.c - syntax error correction
-assignment1_b.c - Logical error correction
-assignment1_c.c - Infinite loop correction
-assignment2.c - File Writing and reading
-assignment3.c - Three student record
-assignment4.c - Commeted program
+## programs
+- assignment1_a.c - syntax error correction
+- assignment1_b.c - Logical error correction
+- assignment1_c.c - Infinite loop correction
+- assignment2.c - File Writing and reading
+- assignment3.c - Three student record
+- assignment4.c - Commeted program
